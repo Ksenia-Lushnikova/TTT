@@ -65,3 +65,4 @@ print(odp)
 print(odp)
 m = "ШВОВв"
 print(odp)
+ry = 90
