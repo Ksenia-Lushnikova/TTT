@@ -68,3 +68,4 @@ print(odp)
 ry = 90
 er = ry + rtu
 print('привет')
+count = 9234
