@@ -69,3 +69,4 @@ ry = 90
 er = ry + rtu
 print('привет')
 count = 9234
+print(ry)
